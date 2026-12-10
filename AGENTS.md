@@ -14,14 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The motion parts `motion-gate` (head: sets `data-8b-live` on `<html>` only with scroll-driven animation support and no reduced motion), `motion-kit` and `motion`, and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
-- Selectors the scripts use:
-  - `section-script:prices`: `.prices__price`
-  - `section-script:book`: `.book__form` `.book__status` `data-done` `data-missing`
-  - `section-script:top`: `.nav__open` `.menu__close`
-  - `scene-script:inside`: `.inside__rail` `.inside__track`
-  - `scene-script:protect`: `.protect__coats`
-  - `scene-script:method`: `.method__steps`
+- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - The prices come from three data attributes on each price element (data-small, data-family, data-large); the script reads them by those names, so add a value in all three when you add a service, and keep the three size labels in step with the radio values small, family and large.
 - The method's steps and photos pair by order and the motion is written for exactly five (data-8b-fixed="5"): the photo rises are CSS rules per position and the step tracking names the five steps, so another count needs those rules and the script changed.
 - The protection list holds exactly four coats (data-8b-fixed="4"): each coat's colour and its timing in the slab are CSS rules per position.
